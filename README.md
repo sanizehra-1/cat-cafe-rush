@@ -4,7 +4,7 @@
 
 A single-file, pixel-art cozy café simulation game built in HTML5 Canvas, vanilla JavaScript, and Web Audio.
 
-**[Play Live Demo](https://sanizehra-1.github.io/cat-cafe-rush/)**
+**[Play Live Demo]([https://sanizehra-1.github.io/cat-cafe-rush/](https://sanizehra-1.github.io/cat-cafe-rush/](https://sanizehra-1.github.io/cat-cafe-rush/))**
 
 ## Origin & Vibe (CBTL Karachi)
 This project started during a coding session at **The Coffee Bean & Tea Leaf (CBTL) in Karachi**—with handwritten notes, an iced drink on the table, and a lot of vibecoding. The warm lighting, layered wood/stone counter feel, menu boards, and cozy café rhythm all borrow from that real-world atmosphere, mixed with pixel-art cat breeds and arcade mini-games.
